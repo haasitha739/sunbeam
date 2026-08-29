@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Perfect Day 🌸</title>
+
+
+    <style>
+
+        /* =========================
+           BASIC SETTINGS
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #fff0f7,
+                    #f3edff,
+                    #fff8e8
+                );
+
+            color: #54234f;
+        }
+
+
+        /* =========================
+           FLOATING FLOWERS
+        ========================= */
+
+        .flower {
+            position: fixed;
+            font-size: 45px;
+            opacity: 0.7;
+            z-index: -1;
+
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .flower1 {
+            top: 120px;
+            left: 25px;
+        }
+
+        .flower2 {
+            top: 250px;
+            right: 25px;
+            animation-delay: 1s;
+        }
+
+        .flower3 {
+            bottom: 150px;
+            left: 35px;
+            animation-delay: 2s;
+        }
+
+        .flower4 {
+            bottom: 70px;
+            right: 40px;
+            animation-delay: 1.5s;
+        }
+
+
+        @keyframes float {
+
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+
+        }
+
+
+        /* =========================
+           NAVIGATION BAR
+        ========================= */
+
+        header {
+
+            background: rgba(255, 255, 255, 0.9);
+
+            padding: 20px 45px;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            box-shadow:
+                0 4px 15px rgba(150, 80, 130, 0.15);
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 10;
+        }
+
+
+        .logo {
+
+            font-size: 28px;
+
+            font-weight: bold;
+
+            color: #e83e8c;
+        }
+
+
+        nav a {
+
+            text-decoration: none;
+
+            color: #63315e;
+
+            font-weight: bold;
+
+            margin-left: 25px;
+
+            transition: 0.3s;
+        }
+
+
+        nav a:hover {
+
+            color: #e83e8c;
+
+        }
+
+
+        /* =========================
+           HERO SECTION
+        ========================= */
+
+        .hero {
+
+            text-align: center;
+
+            padding: 75px 20px 40px;
+        }
+
+
+        .hero .flowers {
+
+            font-size: 35px;
+
+            margin-bottom: 15px;
+        }
+
+
+        .hero h1 {
+
+            font-size: 70px;
+
+            margin-bottom: 15px;
+
+            background:
+
+                linear-gradient(
+                    90deg,
+                    #ff4081,
+                    #9b59b6
+                );
+
+            -webkit-background-clip: text;
+
+            color: transparent;
+        }
+
+
+        .hero p {
+
+            font-size: 21px;
+
+            color: #74456f;
+
+            margin-bottom: 30px;
+        }
+
+
+        /* =========================
+           MAIN BUTTON
+        ========================= */
+
+        .start-button {
+
+            display: inline-block;
+
+            text-decoration: none;
+
+            color: white;
+
+            background:
+
+                linear-gradient(
+                    90deg,
+                    #ff5c9d,
+                    #b86cff
+                );
+
+            padding: 16px 35px;
+
+            border-radius: 35px;
+
+            font-size: 18px;
+
+            font-weight: bold;
+
+            box-shadow:
+
+                0 6px 15px
+                rgba(220, 80, 150, 0.3);
+
+            transition: 0.3s;
+        }
+
+
+        .start-button:hover {
+
+            transform: translateY(-4px) scale(1.03);
+
+            box-shadow:
+
+                0 10px 20px
+                rgba(220, 80, 150, 0.35);
+        }
+
+
+        /* =========================
+           GOOD MORNING CARD
+        ========================= */
+
+        .morning-card {
+
+            width: 90%;
+
+            max-width: 900px;
+
+            margin: 30px auto;
+
+            padding: 30px;
+
+            text-align: center;
+
+            background: rgba(255, 255, 255, 0.9);
+
+            border-radius: 25px;
+
+            box-shadow:
+
+                0 6px 20px
+                rgba(180, 90, 150, 0.15);
+        }
+
+
+        .morning-card h2 {
+
+            color: #e83e8c;
+
+            margin-bottom: 12px;
+
+        }
+
+
+        .morning-card p {
+
+            font-size: 17px;
+
+            line-height: 1.6;
+
+        }
+
+
+        /* =========================
+           QUICK ACCESS
+        ========================= */
+
+        .quick-section {
+
+            width: 90%;
+
+            max-width: 1000px;
+
+            margin: 50px auto;
+        }
+
+
+        .quick-section h2 {
+
+            text-align: center;
+
+            color: #7135b8;
+
+            margin-bottom: 25px;
+
+            font-size: 28px;
+        }
+
+
+        .cards {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 20px;
+        }
+
+
+        /* =========================
+           BUTTON CARDS
+        ========================= */
+
+        .card {
+
+            text-decoration: none;
+
+            color: #54234f;
+
+            background: white;
+
+            padding: 28px 20px;
+
+            border-radius: 20px;
+
+            text-align: center;
+
+            box-shadow:
+
+                0 5px 15px
+                rgba(180, 90, 150, 0.12);
+
+            transition: 0.3s;
+
+            border: 2px solid transparent;
+            cursor: pointer;
+        }
+
+
+        .card:hover {
+
+            transform: translateY(-8px);
+
+            border-color: #f4b5d2;
+
+            box-shadow:
+
+                0 10px 25px
+                rgba(180, 90, 150, 0.2);
+        }
+
+
+        .card .icon {
+
+            font-size: 42px;
+
+            margin-bottom: 12px;
+        }
+
+
+        .card h3 {
+
+            margin-bottom: 8px;
+
+            color: #e83e8c;
+
+        }
+
+
+        .card p {
+
+            font-size: 14px;
+
+            color: #76516f;
+
+        }
+
+
+        /* =========================
+           STICKY NOTES
+        ========================= */
+
+        .notes-section {
+
+            width: 90%;
+
+            max-width: 1000px;
+
+            margin: 60px auto;
+        }
+
+
+        .notes-section h2 {
+
+            text-align: center;
+
+            color: #e83e8c;
+
+            margin-bottom: 30px;
+
+            font-size: 28px;
+        }
+
+
+        .notes {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 25px;
+
+            align-items: start;
+        }
+
+
+        .note {
+
+            min-height: 160px;
+
+            padding: 25px;
+
+            border-radius: 5px;
+
+            box-shadow:
+
+                4px 7px 15px
+                rgba(0, 0, 0, 0.15);
+
+            position: relative;
+
+            transition: 0.3s;
+        }
+
+
+        .note:hover {
+
+            transform:
+                rotate(0deg)
+                scale(1.05);
+
+        }
+
+
+        .note h3 {
+
+            margin-bottom: 12px;
+
+        }
+
+
+        .note p {
+
+            line-height: 1.5;
+
+            font-size: 15px;
+
+        }
+
+
+        .pink {
+
+            background: #ffd6e8;
+
+            transform: rotate(-3deg);
+        }
+
+
+        .yellow {
+
+            background: #fff0b8;
+
+            transform: rotate(2deg);
+        }
+
+
+        .green {
+
+            background: #d9f5d0;
+
+            transform: rotate(-2deg);
+        }
+
+
+        /* Tape on sticky notes */
+
+        .note::before {
+
+            content: "";
+
+            position: absolute;
+
+            top: -10px;
+
+            left: 35%;
+
+            width: 65px;
+
+            height: 20px;
+
+            background:
+                rgba(255, 255, 255, 0.6);
+
+            transform: rotate(-3deg);
+        }
+
+
+        /* =========================
+           DAILY QUOTE
+        ========================= */
+
+        .quote {
+
+            width: 90%;
+
+            max-width: 800px;
+
+            margin: 60px auto;
+
+            padding: 35px;
+
+            text-align: center;
+
+            background:
+
+                linear-gradient(
+                    135deg,
+                    #ffe8f2,
+                    #eee1ff
+                );
+
+            border-radius: 25px;
+
+            box-shadow:
+
+                0 5px 20px
+                rgba(180, 90, 150, 0.12);
+        }
+
+
+        .quote h2 {
+
+            color: #9b6200;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .quote p {
+
+            font-size: 20px;
+
+            font-style: italic;
+
+            line-height: 1.5;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+
+            margin-top: 70px;
+
+            padding: 35px;
+
+            text-align: center;
+
+            background:
+
+                linear-gradient(
+                    90deg,
+                    #ffe0ee,
+                    #eee1ff
+                );
+
+            color: #6b336b;
+        }
+
+
+        footer .flowers {
+
+            font-size: 30px;
+
+            margin-bottom: 10px;
+        }
+
+
+        /* =========================
+           MOBILE DESIGN
+        ========================= */
+
+        @media (max-width: 800px) {
+
+            header {
+
+                flex-direction: column;
+
+                gap: 15px;
+
+            }
+
+
+            nav a {
+
+                margin: 8px;
+
+            }
+
+
+            .hero h1 {
+
+                font-size: 48px;
+
+            }
+
+
+            .cards {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .notes {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .flower {
+
+                font-size: 30px;
+
+            }
+
+        }
+/* =========================
+   PETALS OF PROGRESS
+========================= */
+
+.petals-section {
+    width: 90%;
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 35px;
+
+    background: rgba(255, 255, 255, 0.92);
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 6px 20px rgba(180, 90, 150, 0.15);
+
+    text-align: center;
+}
+
+.petals-section h2 {
+    color: #e83e8c;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.petals-intro {
+    color: #76516f;
+    margin-bottom: 25px;
+}
+
+
+/* FLOWER */
+
+.flower-progress {
+    font-size: 75px;
+    margin: 15px;
+
+    transition: 0.5s;
+
+    filter:
+        drop-shadow(0 5px 5px rgba(0, 0, 0, 0.12));
+}
+
+.flower-progress.bloom {
+    transform: scale(1.2);
+
+}
+
+
+/* PETAL COUNTER */
+
+.petal-count {
+    display: inline-block;
+
+    background: #ffe2ef;
+
+    color: #d52f78;
+
+    padding: 10px 20px;
+
+    border-radius: 25px;
+
+    font-weight: bold;
+
+    margin-bottom: 25px;
+}
+
+
+/* CHALLENGES */
+
+.challenges {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+
+    margin-top: 20px;
+}
+
+
+.challenge {
+    padding: 20px;
+
+    border-radius: 18px;
+
+    background: #fff7fb;
+
+    border: 2px solid #f8d8e9;
+
+    transition: 0.3s;
+}
+
+
+.challenge:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 7px 15px rgba(220, 100, 160, 0.15);
+}
+
+
+.challenge-icon {
+    font-size: 35px;
+
+    margin-bottom: 10px;
+}
+
+
+.challenge h3 {
+    color: #7135b8;
+
+    margin-bottom: 8px;
+}
+
+
+.challenge p {
+    color: #76516f;
+
+    font-size: 14px;
+
+    margin-bottom: 15px;
+}
+
+
+/* DONE BUTTON */
+
+.done-button {
+    border: none;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff75ad,
+            #b86cff
+        );
+
+    color: white;
+
+    padding: 10px 18px;
+
+    border-radius: 25px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.done-button:hover {
+    transform: scale(1.05);
+}
+
+
+.done-button.completed {
+    background: #8bcf70;
+
+    cursor: default;
+}
+
+
+/* MESSAGE */
+
+.bloom-message {
+    margin-top: 25px;
+
+    padding: 18px;
+
+    background: #fff4d9;
+
+    border-radius: 15px;
+
+    color: #8a5a00;
+
+    font-weight: bold;
+
+    display: none;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .challenges {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- FLOATING FLOWERS -->
+
+    <div class="flower flower1">🌸</div>
+
+    <div class="flower flower2">🌷</div>
+
+    <div class="flower flower3">🌼</div>
+
+    <div class="flower flower4">🌺</div>
+
+
+
+    <!-- =========================
+         NAVIGATION
+    ========================= -->
+
+    <header>
+
+        <div class="logo">
+            🌸 Perfect Day
+        </div>
+
+
+        <nav>
+
+            <a href="home.html">
+                Home
+            </a>
+
+            <a href="index.html">
+                Schedule
+            </a>
+
+            <a href="#tasks">
+                Tasks
+            </a>
+
+            <a href="#notes">
+                Notes
+            </a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- =========================
+         HERO
+    ========================= -->
+
+    <section class="hero">
+
+        <div class="flowers">
+            🌷 🌸 🌼 🌺 🌸 🌷
+        </div>
+
+
+        <h1>
+            Perfect Day
+        </h1>
+
+
+        <p>
+            Plan your day. Create your moments. Enjoy your journey. 💕
+        </p>
+
+
+        <a
+            href="index.html"
+            class="start-button"
+        >
+            ✨ Start My Day
+        </a>
+
+    </section>
+
+
+
+    <!-- =========================
+         GOOD MORNING
+    ========================= -->
+
+    <section class="morning-card">
+
+        <h2>
+            🌞 Good Morning!
+        </h2>
+
+
+        <p>
+            Today is a fresh beginning.
+            Take things one step at a time,
+            stay positive, and make your day
+            meaningful. 🌸
+        </p>
+
+
+        <br>
+
+
+        <p>
+            <strong>
+                Ready to make it a Perfect Day? 💗
+            </strong>
+        </p>
+
+    </section>
+
+
+
+    <!-- =========================
+         QUICK ACCESS
+    ========================= -->
+
+    <section class="quick-section" id="tasks">
+
+        <h2>
+            🌷 Quick Access
+        </h2>
+
+
+        <div class="cards">
+
+
+            <!-- SCHEDULE -->
+
+            <a
+                href="index.html"
+                class="card"
+            >
+
+                <div class="icon">
+                    🌅
+                </div>
+
+                <h3>
+                    My Schedule
+                </h3>
+
+                <p>
+                    See your daily timetable
+                    and plan your day.
+                </p>
+
+            </a>
+
+
+
+            <!-- TASKS -->
+
+            <a
+                href="#tasks"
+                class="card"
+            >
+
+                <div class="icon">
+                    📝
+                </div>
+
+                <h3>
+                    My Tasks
+                </h3>
+
+                <p>
+                    Keep track of the things
+                    you want to complete.
+                </p>
+
+            </a>
+
+
+
+            <!-- NOTES -->
+
+            <a
+                href="#notes"
+                class="card"
+            >
+
+                <div class="icon">
+                    🌸
+                </div>
+
+                <h3>
+                    My Notes
+                </h3>
+
+                <p>
+                    Keep your little ideas
+                    and reminders here.
+                </p>
+
+            </a>
+
+
+
+            <!-- PROGRESS -->
+
+            <a
+                href="index.html#progress"
+                class="card"
+            >
+
+                <div class="icon">
+                    🌟
+                </div>
+
+                <h3>
+                    My Progress
+                </h3>
+
+                <p>
+                    See how much of your
+                    day you have completed.
+                </p>
+
+            </a>
+
+
+
+            <!-- QUOTE -->
+
+            <a
+                href="#quote"
+                class="card"
+            >
+
+                <div class="icon">
+                    💭
+                </div>
+
+                <h3>
+                    Daily Quote
+                </h3>
+
+                <p>
+                    A little motivation
+                    for your day.
+                </p>
+
+            </a>
+
+
+
+            <!-- JOURNAL -->
+
+            <a
+                href="#journal"
+                class="card"
+            >
+
+                <div class="icon">
+                    📖
+                </div>
+
+                <h3>
+                    My Journal
+                </h3>
+
+                <p>
+                    Write down your thoughts
+                    and memories.
+                </p>
+
+            </a>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         STICKY NOTES
+    ========================= -->
+
+    <section
+        class="notes-section"
+        id="notes"
+    >
+
+        <h2>
+            📝 My Little Notes
+        </h2>
+
+
+        <div class="notes">
+
+
+            <div class="note pink">
+
+                <h3>
+                    🌸 Today's Goal
+                </h3>
+
+                <p>
+                    Stay focused and finish
+                    the important things first.
+                    💗
+                </p>
+
+            </div>
+
+
+
+            <div class="note yellow">
+
+                <h3>
+                    💡 Remember
+                </h3>
+
+                <p>
+                    Take small breaks and
+                    give yourself time to relax.
+                    ✨
+                </p>
+
+            </div>
+
+
+
+            <div class="note green">
+
+                <h3>
+                    🌱 New Idea
+                </h3>
+
+                <p>
+                    Learn something new
+                    today and keep growing.
+                    🌿
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         DAILY QUOTE
+    ========================= -->
+
+    <section
+        class="quote"
+        id="quote"
+    >
+
+        <h2>
+            🌷 Daily Reminder
+        </h2>
+
+
+        <p>
+            "Small steps every day
+            create big results."
+        </p>
+
+
+        <br>
+
+
+        <div>
+            💗 🌸 💗 🌸 💗
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         JOURNAL
+    ========================= -->
+
+    <section
+        class="morning-card"
+        id="journal"
+    >
+
+        <h2>
+            📖 My Journal
+        </h2>
+
+
+        <p>
+            Write something about your day,
+            your thoughts, your ideas,
+            or something that made you happy.
+            🌸
+        </p>
+
+
+        <br>
+
+
+        <textarea
+            placeholder="Write your thoughts here..."
+            style="
+                width: 90%;
+                height: 120px;
+                padding: 15px;
+                border: 2px solid #f4c6dc;
+                border-radius: 15px;
+                resize: none;
+                outline: none;
+                font-size: 15px;
+            "
+        ></textarea>
+
+    </section>
+
+
+
+    <!-- =========================
+         PROGRESS
+    ========================= -->
+
+    <section class="petals-section" id="progress">
+        <h2>🌸 Petals of Progress</h2>
+        <p class="petals-intro">Complete a few small goals and watch your flower bloom.</p>
+
+        <div class="flower-progress" id="flowerProgress">🌱</div>
+        <div class="petal-count" id="petalCount">0 / 3 completed</div>
+
+        <div class="challenges">
+            <div class="challenge">
+                <div class="challenge-icon">🌅</div>
+                <h3>Start the Day</h3>
+                <p>Begin your morning with a simple plan.</p>
+                <button class="done-button" type="button">Mark Done</button>
+            </div>
+
+            <div class="challenge">
+                <div class="challenge-icon">📝</div>
+                <h3>Complete a Task</h3>
+                <p>Finish one important thing from your list.</p>
+                <button class="done-button" type="button">Mark Done</button>
+            </div>
+
+            <div class="challenge">
+                <div class="challenge-icon">💗</div>
+                <h3>Take a Break</h3>
+                <p>Give yourself a peaceful moment to recharge.</p>
+                <button class="done-button" type="button">Mark Done</button>
+            </div>
+        </div>
+
+        <div class="bloom-message" id="bloomMessage">
+            🌸 Beautiful! You completed all three. Your flower is blooming!
+        </div>
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer>
+
+        <div class="flowers">
+            🌷 🌸 🌼 🌺 🌷
+        </div>
+
+
+        <p>
+            ✨ Make today beautiful and meaningful. ✨
+        </p>
+
+
+        <br>
+
+
+        <p>
+            Made with 💗 for a Perfect Day
+        </p>
+
+    </footer>
+
+    <script>
+        // Make the homepage controls interactive.
+        document.querySelectorAll('.card, .start-button').forEach(button => {
+            button.addEventListener('click', function () {
+                const target = this.getAttribute('href');
+
+                // Let normal links (such as index.html) continue to their page.
+                if (!target || !target.startsWith('#')) return;
+
+                const section = document.querySelector(target);
+                if (section) {
+                    section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Save the journal automatically in this browser.
+        const journal = document.querySelector('#journal textarea');
+        if (journal) {
+            journal.value = localStorage.getItem('perfectDayJournal') || '';
+
+            journal.addEventListener('input', () => {
+                localStorage.setItem('perfectDayJournal', journal.value);
+            });
+        }
+
+        // Petals of Progress
+        const doneButtons = document.querySelectorAll('.done-button');
+        const petalCount = document.getElementById('petalCount');
+        const flowerProgress = document.getElementById('flowerProgress');
+        const bloomMessage = document.getElementById('bloomMessage');
+
+        function updateProgress() {
+            const completed = document.querySelectorAll('.done-button.completed').length;
+            petalCount.textContent = `${completed} / ${doneButtons.length} completed`;
+
+            if (completed === 0) flowerProgress.textContent = '🌱';
+            if (completed === 1) flowerProgress.textContent = '🌿';
+            if (completed === 2) flowerProgress.textContent = '🌷';
+            if (completed === 3) flowerProgress.textContent = '🌸';
+
+            flowerProgress.classList.toggle('bloom', completed === doneButtons.length);
+            bloomMessage.style.display = completed === doneButtons.length ? 'block' : 'none';
+        }
+
+        doneButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                button.classList.toggle('completed');
+                button.textContent = button.classList.contains('completed') ? '✓ Done' : 'Mark Done';
+                updateProgress();
+            });
+        });
+
+        // Keyboard-friendly card controls.
+        document.querySelectorAll('.card').forEach(card => {
+            card.setAttribute('role', 'button');
+            card.setAttribute('tabindex', '0');
+
+            card.addEventListener('keydown', event => {
+                if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    card.click();
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
